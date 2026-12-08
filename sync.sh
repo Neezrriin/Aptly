@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -e
 
-MSG="${1:-Auto-sync sale listings and rebuild DB}"
+COUNT="${1:-5}"
+MSG="${2:-Auto-sync ${COUNT} sale listings and rebuild DB}"
 
 if ! git pull origin main --no-rebase --no-edit; then
   echo "Conflict detected during pull. Rebuilding SQLite DB and completing merge..."
@@ -10,7 +11,7 @@ if ! git pull origin main --no-rebase --no-edit; then
   git commit --no-edit
 fi
 
-python3 auto_sync.py
+python3 auto_sync.py "$COUNT"
 python3 build_db.py
 
 git add .
@@ -27,4 +28,4 @@ if ! git push origin main; then
   git push origin main
 fi
 
-echo "Done! Everything is synced with origin/main."
+echo "Done! Synced ${COUNT} listings with origin/main."
