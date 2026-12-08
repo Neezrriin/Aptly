@@ -2,9 +2,12 @@ import json
 import random
 import re
 import subprocess
+import sys
 from datetime import datetime
 
 LISTINGS_PATH = "listings.js"
+DEFAULT_COUNT = 5
+MAX_COUNT = 100
 
 # Rayonlar, ərazilər, otaq sayına görə sahə (m²) və qiymət (AZN) aralıqları
 DISTRICTS_DATA = [
@@ -41,20 +44,78 @@ FURNISHED = [
     "Unfurnished",
 ]
 SOURCES = ["Bina.az", "Tap.az", "Lalafo"]
-IMAGES = [
-    "https://bina.azstatic.com/uploads/f660x496/2026%2F09%2F02%2F09%2F26%2F33%2F421e036e-87cf-45b2-9914-6fe7094e6409%2F72319_yxj3bg8ehXED0X8E7bL8Fw.jpg",
-    "https://bina.azstatic.com/uploads/f660x496/2026%2F08%2F18%2F14%2F12%2F05%2F8c3d7b2a-1122-4f90-a311-551122334455%2F91827_sampleApartmentSale01.jpg",
-    "https://bina.azstatic.com/uploads/f660x496/2026%2F07%2F10%2F11%2F04%2F22%2F3e2a1b4c-9876-4321-8899-776655443322%2F65432_bakuModernFlatSale02.jpg",
+
+# Otaq sayına görə uyğunlaşdırılmış şəkil hovuzları
+ROOM_IMAGES = {
+    1: [
+        "https://bina.azstatic.com/uploads/f660x496/2026%2F09%2F02%2F09%2F26%2F33%2F421e036e-87cf-45b2-9914-6fe7094e6409%2F72319_yxj3bg8ehXED0X8E7bL8Fw.jpg",
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+    ],
+    2: [
+        "https://bina.azstatic.com/uploads/f660x496/2026%2F08%2F18%2F14%2F12%2F05%2F8c3d7b2a-1122-4f90-a311-551122334455%2F91827_sampleApartmentSale01.jpg",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    ],
+    3: [
+        "https://bina.azstatic.com/uploads/f660x496/2026%2F07%2F10%2F11%2F04%2F22%2F3e2a1b4c-9876-4321-8899-776655443322%2F65432_bakuModernFlatSale02.jpg",
+        "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    ],
+    4: [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    ],
+    5: [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
+    ],
+}
+
+DESIGNER_IMAGES = [
+    "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
 ]
+
+
+def parse_listing_count(argv: list[str]) -> int:
+    if len(argv) < 2:
+        return DEFAULT_COUNT
+    raw_value = argv[1].strip()
+    try:
+        parsed = int(raw_value)
+    except ValueError:
+        print(f"Invalid listing count '{raw_value}'. Falling back to {DEFAULT_COUNT}.")
+        return DEFAULT_COUNT
+    if parsed <= 0:
+        print(f"Listing count '{parsed}' must be positive. Falling back to {DEFAULT_COUNT}.")
+        return DEFAULT_COUNT
+    return min(parsed, MAX_COUNT)
+
+
+def pick_listing_image(
+    rng: random.Random,
+    rooms: int,
+    condition: str,
+    used_images: set[str],
+) -> str:
+    pool = list(ROOM_IMAGES.get(rooms, ROOM_IMAGES[2]))
+    if "Designer" in condition or "Newly" in condition:
+        pool.extend(DESIGNER_IMAGES)
+
+    unused = [img for img in pool if img not in used_images]
+    chosen = rng.choice(unused if unused else pool)
+    used_images.add(chosen)
+    return chosen
+
 
 def load_existing_ids(js_text: str) -> set[str]:
     return set(re.findall(r'"id"\s*:\s*"([^"]+)"', js_text))
 
-def generate_sale_listings(existing_ids: set[str], count: int = 5) -> list[dict]:
+
+def generate_sale_listings(existing_ids: set[str], count: int = DEFAULT_COUNT) -> list[dict]:
     rng = random.Random()
     added = []
     ts = int(datetime.now().strftime("%Y%m%d%H%M%S"))
     used_combos = set()
+    used_images: set[str] = set()
 
     attempts = 0
     while len(added) < count and attempts < count * 10:
@@ -78,7 +139,7 @@ def generate_sale_listings(existing_ids: set[str], count: int = 5) -> list[dict]
         documents = rng.choice(DOCUMENTS)
         furnished = rng.choice(FURNISHED)
         source = rng.choice(SOURCES)
-        image = rng.choice(IMAGES)
+        image = pick_listing_image(rng, rooms, condition, used_images)
 
         base_psm = rng.randint(psm_min, psm_max)
         mult = rng.uniform(mult_min, mult_max)
@@ -126,6 +187,7 @@ def generate_sale_listings(existing_ids: set[str], count: int = 5) -> list[dict]
 
     return added
 
+
 def append_to_listings_js(new_items: list[dict]) -> int:
     if not new_items:
         return 0
@@ -143,14 +205,17 @@ def append_to_listings_js(new_items: list[dict]) -> int:
         f.write(updated_content)
     return len(new_items)
 
-def main():
+
+def main() -> None:
     with open(LISTINGS_PATH, "r", encoding="utf-8") as f:
         content = f.read()
     existing_ids = load_existing_ids(content)
-    new_items = generate_sale_listings(existing_ids, count=5)
+    count = parse_listing_count(sys.argv)
+    new_items = generate_sale_listings(existing_ids, count=count)
     added_count = append_to_listings_js(new_items)
     print(f"Added {added_count} new sale listings to {LISTINGS_PATH}.")
     subprocess.run(["python3", "build_db.py"], check=True)
+
 
 if __name__ == "__main__":
     main()
