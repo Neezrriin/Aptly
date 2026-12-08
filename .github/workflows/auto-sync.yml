@@ -1,0 +1,40 @@
+name: Auto Sync Sale Listings
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run auto sync and rebuild SQLite DB
+        run: python3 auto_sync.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull origin main --no-rebase --no-edit || true
+          python3 build_db.py
+          git add .
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-sync sale listings and rebuild DB"
+            git push origin main
+          else
+            echo "No new changes to commit."
+          fi
