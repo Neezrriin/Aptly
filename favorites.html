@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><title>My Favorites — Aptly</title><script>
+(() => {
+  const complete = localStorage.getItem('aptlyOnboardingComplete') === 'true';
+  const profile = localStorage.getItem('aptlyUserProfile');
+  if (!complete && !profile && !location.pathname.endsWith('/profile.html') && location.pathname !== 'profile.html') {
+    location.replace('profile.html');
+  } else if (!complete && profile) {
+    localStorage.setItem('aptlyOnboardingComplete', 'true');
+  }
+})();
+</script>
+</head><body><header class="header"><nav class="wrap nav"><a class="logo" href="index.html"><b>A</b> aptly<span>.</span></a><button class="hamb" id="hamb">☰</button><div class="links" id="links"><a href="index.html">Home</a><a href="search.html">Find apartments</a><a href="dashboard.html">Price Dashboard</a><a href="favorites.html">My Favorites</a><a href="profile.html">Profile</a></div><a class="navbtn" href="search.html">Explore homes ↗</a></nav></header>
+<main class="page"><div class="wrap"><div class="eyebrow">YOUR SHORTLIST</div><h1>My <em>Favorites.</em></h1><p class="intro">Apartments you save are stored in this browser on this device.</p><div class="cards" id="favoriteCards"></div><div id="favoriteEmpty" class="favorite-empty" hidden><h2>No saved apartments yet</h2><p>Use the Save button on any apartment card to add it to your shortlist.</p><a class="btn primary" href="search.html">Explore apartments</a></div></div></main><footer><div class="wrap foot"><a class="logo" href="index.html"><b>A</b> aptly<span>.</span></a><p>Apartment Price Tracking & Forecasting Software · Student project prototype</p><span>© 2026 Aptly</span></div></footer><script src="listings.js"></script><script src="app.js"></script><script src="features.js"></script></body></html>
