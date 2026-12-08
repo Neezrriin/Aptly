@@ -48,31 +48,57 @@ SOURCES = ["Bina.az", "Tap.az", "Lalafo"]
 # Otaq sayına görə uyğunlaşdırılmış şəkil hovuzları
 ROOM_IMAGES = {
     1: [
-        "https://bina.azstatic.com/uploads/f660x496/2026%2F09%2F02%2F09%2F26%2F33%2F421e036e-87cf-45b2-9914-6fe7094e6409%2F72319_yxj3bg8ehXED0X8E7bL8Fw.jpg",
         "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     ],
     2: [
-        "https://bina.azstatic.com/uploads/f660x496/2026%2F08%2F18%2F14%2F12%2F05%2F8c3d7b2a-1122-4f90-a311-551122334455%2F91827_sampleApartmentSale01.jpg",
         "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
     ],
     3: [
-        "https://bina.azstatic.com/uploads/f660x496/2026%2F07%2F10%2F11%2F04%2F22%2F3e2a1b4c-9876-4321-8899-776655443322%2F65432_bakuModernFlatSale02.jpg",
         "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     ],
     4: [
         "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
         "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
     ],
     5: [
         "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
         "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     ],
 }
 
-DESIGNER_IMAGES = [
-    "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
-]
+# Təmir tipinə görə şəkil hovuzları
+CONDITION_IMAGES = {
+    "Designer renovation": [
+        "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Newly renovated": [
+        "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Renovated": [
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    ],
+    "Medium renovation": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
+    ],
+}
+
+FALLBACK_IMAGE = "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80"
 
 
 def parse_listing_count(argv: list[str]) -> int:
@@ -96,12 +122,21 @@ def pick_listing_image(
     condition: str,
     used_images: set[str],
 ) -> str:
-    pool = list(ROOM_IMAGES.get(rooms, ROOM_IMAGES[2]))
-    if "Designer" in condition or "Newly" in condition:
-        pool.extend(DESIGNER_IMAGES)
+    room_pool = ROOM_IMAGES.get(rooms, ROOM_IMAGES[2])
+    cond_pool = CONDITION_IMAGES.get(condition, [])
 
-    unused = [img for img in pool if img not in used_images]
-    chosen = rng.choice(unused if unused else pool)
+    # Əvvəlcə həm təmirə, həm otaq sayına uyğun ortaq şəkillərə üstünlük ver
+    matched = [url for url in cond_pool if url in room_pool]
+    candidates = matched or cond_pool or room_pool
+
+    if not candidates:
+        return FALLBACK_IMAGE
+
+    unused = [img for img in candidates if img not in used_images]
+    if not unused:
+        unused = [img for img in room_pool if img not in used_images] or candidates
+
+    chosen = rng.choice(unused)
     used_images.add(chosen)
     return chosen
 
