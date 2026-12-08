@@ -1,0 +1,49 @@
+name: Run SQL & Publish Result
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-sql:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build SQLite database from listings.js
+        run: python3 build_db.py
+
+      - name: Run SQL queries and generate report
+        run: |
+          {
+            echo "# SQL Query Results"
+            echo ""
+            echo "## Users (username & name)"
+            echo '```text'
+            sqlite3 -header -column aptly.sqlite3 "SELECT username, name FROM users ORDER BY id;"
+            echo '```'
+            echo ""
+            echo "## Listings & Comments"
+            echo '```text'
+            sqlite3 -header -column aptly.sqlite3 "SELECT l.id AS listing_id, l.title, l.price, u.username, u.name, c.comment_text FROM listings l JOIN users u ON l.user_id = u.id LEFT JOIN comments c ON l.id = c.listing_id ORDER BY l.id, c.id;"
+            echo '```'
+          } > sql_result.md
+          cat sql_result.md
+
+      - name: Commit updated SQL result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aptly.sqlite3 sql_result.md
+          git diff --staged --quiet || git commit -m "Update SQLite database and query results"
+          git push
