@@ -1,12 +1,144 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apartment Search — Aptly</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script>
-(() => {
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find apartments — Aptly</title>
+<link rel="stylesheet" href="styles.css">
+<script>
+(function(){
   const complete = localStorage.getItem('aptlyOnboardingComplete') === 'true';
   const profile = localStorage.getItem('aptlyUserProfile');
-  if (!complete && !profile && !location.pathname.endsWith('/profile.html') && location.pathname !== 'profile.html') {
-    location.replace('profile.html');
+  if (!complete && !profile) {
+    location.replace('index.html');
   } else if (!complete && profile) {
     localStorage.setItem('aptlyOnboardingComplete', 'true');
   }
 })();
 </script>
-</head><body><header class="header"><nav class="wrap nav"><a class="logo" href="index.html"><b>A</b> aptly<span>.</span></a><button class="hamb" id="hamb">☰</button><div class="links" id="links"><a href="index.html">Home</a><a class="active" href="search.html">Find apartments</a><a href="index.html#sources">Sources</a><a href="index.html#about">About</a><a href="dashboard.html">Price Dashboard</a><a href="favorites.html">My Favorites</a><a href="profile.html">Profile</a></div><a class="navbtn" href="index.html">Back home ↗</a></nav></header><main class="page"><div class="wrap"><div class="eyebrow">BAKU APARTMENT CATALOGUE</div><h1>Find a home that<br><em>feels right.</em></h1><p class="intro">Browse curated, newly renovated and modern apartments from Bina.az, Tap.az and Lalafo.</p><div class="search-layout"><aside class="filters"><div class="filter-head"><h2>Filter properties</h2><button id="reset" class="reset">Reset</button></div><label>District<select id="district"><option value="">All districts</option><option value="Yasamal">Yasamal</option><option value="Khatai">Khatai</option><option value="Nasimi">Nasimi</option><option value="Narimanov">Narimanov</option></select></label><label>Maximum price<select id="maxPrice"><option value="">Any budget</option><option value="150000">150,000 AZN</option><option value="180000">180,000 AZN</option><option value="220000">220,000 AZN</option><option value="260000">260,000 AZN</option><option value="300000">300,000 AZN</option></select></label><label>Rooms<select id="rooms"><option value="">Any rooms</option><option value="1">1 room</option><option value="2">2 rooms</option><option value="3">3 rooms</option></select></label><label>Source<select id="source"><option value="">All sources</option><option>Bina.az</option><option>Tap.az</option><option>Lalafo</option></select></label><label>Minimum area<select id="minArea"><option value="">Any size</option><option value="50">50 m²+</option><option value="60">60 m²+</option><option value="80">80 m²+</option></select></label><div class="filter-note">Only new-build properties described as renovated or newly renovated are included in this curated sample.</div></aside><section><div class="results-head"><div><b id="count">9 apartments</b><small> · Listing examples researched 26 Nov 2026</small></div><select id="sort"><option value="recommended">Sort: Recommended</option><option value="priceAsc">Price: Low to high</option><option value="priceDesc">Price: High to low</option><option value="areaDesc">Largest area</option></select></div><div class="cards" id="searchCards"></div><div id="compareTray"></div><div class="empty" id="empty" hidden>No apartments match these filters. Try changing your search.</div><p class="disclaimer">Availability and prices can change. Some source listing dates are older than the research check date. Aptly has not independently inspected the properties. Verify details with the advertiser before making a decision.</p></section></div></div></main><footer><div class="wrap foot"><a class="logo" href="index.html"><b>A</b> aptly<span>.</span></a><p>Independent property search prototype</p><span>© 2026 Aptly</span></div></footer><script src="listings.js"></script><script src="app.js"></script></body></html>
+</head>
+<body>
+<header class="header">
+  <nav class="wrap nav">
+    <a class="logo" href="index.html"><b>A</b> aptly<span>.</span></a>
+    <button class="hamb" id="hamb">☰</button>
+    <div class="links" id="links">
+      <a href="index.html">Home</a>
+      <a class="active" href="search.html">Find apartments</a>
+      <a href="index.html#sources">Sources</a>
+      <a href="index.html#about">About</a>
+      <a href="dashboard.html">Price Dashboard</a>
+      <a href="favorites.html">My Favorites</a>
+      <a href="profile.html">Profile</a>
+    </div>
+    <a class="navbtn" href="index.html">Back home ↗</a>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <div class="eyebrow">BAKU APARTMENT CATALOGUE</div>
+    <h1>Find a home that<br><em>feels right.</em></h1>
+    <p class="intro">Browse curated, newly renovated and modern apartments for sale from Bina.az, Tap.az and Lalafo.</p>
+    <div class="search-layout">
+      <aside class="filters">
+        <div class="filter-head">
+          <h2>Filter properties</h2>
+          <button id="reset" class="reset">Reset</button>
+        </div>
+        <label>District
+          <select id="district">
+            <option value="">All districts</option>
+          </select>
+        </label>
+        <label>Area / Metro
+          <select id="areaName">
+            <option value="">All areas & metros</option>
+          </select>
+        </label>
+        <label>Maximum price
+          <select id="maxPrice">
+            <option value="">Any budget</option>
+            <option value="150000">150,000 AZN</option>
+            <option value="180000">180,000 AZN</option>
+            <option value="220000">220,000 AZN</option>
+            <option value="260000">260,000 AZN</option>
+            <option value="350000">350,000 AZN</option>
+            <option value="500000">500,000 AZN</option>
+            <option value="800000">800,000 AZN</option>
+          </select>
+        </label>
+        <label>Rooms
+          <select id="rooms">
+            <option value="">Any rooms</option>
+          </select>
+        </label>
+        <label>Building type
+          <select id="building">
+            <option value="">All building types</option>
+          </select>
+        </label>
+        <label>Documents
+          <select id="documents">
+            <option value="">Any documents</option>
+            <option value="kupca">Title deed (Kupça / Çıxarış)</option>
+            <option value="agreement">MTK Agreement</option>
+          </select>
+        </label>
+        <label>Furnishing
+          <select id="furnished">
+            <option value="">Any furnishing</option>
+            <option value="furnished">Furnished / Appliances included</option>
+            <option value="kitchen">Built-in kitchen / Partial</option>
+            <option value="unfurnished">Unfurnished</option>
+          </select>
+        </label>
+        <label>Source
+          <select id="source">
+            <option value="">All sources</option>
+          </select>
+        </label>
+        <label>Minimum area
+          <select id="minArea">
+            <option value="">Any size</option>
+            <option value="50">50 m²+</option>
+            <option value="60">60 m²+</option>
+            <option value="80">80 m²+</option>
+            <option value="100">100 m²+</option>
+            <option value="130">130 m²+</option>
+          </select>
+        </label>
+        <div class="filter-note">All listed properties are residential apartments for sale with full asking prices.</div>
+      </aside>
+
+      <section>
+        <div class="results-head">
+          <div><b id="count">0 apartments</b><small> · Updated catalogue</small></div>
+          <select id="sort">
+            <option value="recommended">Sort: Recommended</option>
+            <option value="priceAsc">Price: Low to high</option>
+            <option value="priceDesc">Price: High to low</option>
+            <option value="areaDesc">Largest area</option>
+            <option value="sqmAsc">Lowest price / m²</option>
+          </select>
+        </div>
+        <div class="cards" id="searchCards"></div>
+        <div id="compareTray"></div>
+        <div class="empty" id="empty" hidden>No apartments match these filters. Try changing your search.</div>
+        <p class="disclaimer">Availability and prices can change. Some source listing dates are older than the research check date. Aptly has not independently inspected the properties. Verify details with the advertiser before making a decision.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="logo" href="index.html"><b>A</b> aptly<span>.</span></a>
+    <p>Independent property search prototype</p>
+    <span>© 2026 Aptly</span>
+  </div>
+</footer>
+<script src="listings.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
