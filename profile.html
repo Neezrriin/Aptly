@@ -32,7 +32,10 @@
           <div class="profile-detail"><span>Name</span><b id="displayFirstName"></b></div>
           <div class="profile-detail"><span>Surname</span><b id="displayLastName"></b></div>
           <div class="profile-detail"><span>Email</span><b id="displayEmail"></b></div>
-          <button class="edit-profile-link" id="editProfile" type="button">Edit Profile</button>
+          <div class="profile-form-actions">
+            <button class="edit-profile-link" id="editProfile" type="button">Edit Profile</button>
+            <button class="edit-profile-link" id="resetProfileBtn" type="button">Reset Profile</button>
+          </div>
         </div>
         <form id="profileForm" class="profile-edit-form">
           <div class="form-grid profile-form-grid">
@@ -45,6 +48,7 @@
           <div class="profile-form-actions">
             <button class="action-button" type="submit">Save Profile</button>
             <button class="small-action cancel-edit" id="cancelEdit" type="button" hidden>Cancel</button>
+            <button class="small-action" id="resetProfileFormBtn" type="button">Reset</button>
           </div>
           <p class="profile-message" id="profileMessage" role="status" aria-live="polite"></p>
           <a class="btn primary" id="continueToSite" href="index.html" hidden>Continue to Aptly →</a>
@@ -69,6 +73,13 @@
       $('displayFirstName').textContent=p.firstName||'—'; $('displayLastName').textContent=p.lastName||'—'; $('displayEmail').textContent=p.email||'—';
       read.hidden=false; form.hidden=true;
     }
+    function resetAllProfile(){
+      localStorage.removeItem(KEY);
+      localStorage.removeItem(COMPLETE);
+      sessionStorage.removeItem(KEY);
+      form.reset();
+      location.reload();
+    }
     if(!firstVisit && profile){ showRead(profile); }
     else { setValues(profile); form.hidden=false; read.hidden=true; }
     form.addEventListener('submit',e=>{
@@ -83,6 +94,8 @@
     $('continueToSite').addEventListener('click',()=>localStorage.setItem(COMPLETE,'true'));
     $('editProfile').addEventListener('click',()=>{ setValues(profile); read.hidden=true; form.hidden=false; $('profileMessage').textContent=''; $('cancelEdit').hidden=false; });
     $('cancelEdit').addEventListener('click',()=>{ showRead(profile); $('cancelEdit').hidden=true; });
+    $('resetProfileBtn')?.addEventListener('click', resetAllProfile);
+    $('resetProfileFormBtn')?.addEventListener('click', resetAllProfile);
     $('hamb')?.addEventListener('click',()=>$('links')?.classList.toggle('open'));
   })();
   </script>

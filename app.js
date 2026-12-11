@@ -1,5 +1,6 @@
 const SAVED_KEY = 'aptlySavedIds';
 const COMP_KEY = 'aptlyCompareIds';
+const PROFILE_KEYS = ['aptlyUserProfile', 'aptlyOnboardingComplete', 'aptly_profile', 'userProfile', 'profile'];
 
 function getSaved() {
   try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch { return []; }
@@ -298,6 +299,16 @@ if (root) {
     bindCardActions(root);
   }
 }
+
+document.getElementById('resetProfileBtn')?.addEventListener('click', () => {
+  PROFILE_KEYS.forEach(k => {
+    localStorage.removeItem(k);
+    sessionStorage.removeItem(k);
+  });
+  const form = document.getElementById('profileForm');
+  if (form) form.reset();
+  location.reload();
+});
 
 const hamb = document.getElementById('hamb'), links = document.getElementById('links');
 hamb?.addEventListener('click', () => {

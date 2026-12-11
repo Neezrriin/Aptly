@@ -34,7 +34,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Nov 2026",
     "url": "https://bina.az/items/6607557",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "A newly renovated two-room apartment in a new building close to Həzi Aslanov metro. The source listing states that the apartment has not been occupied after renovation."
   },
   {
@@ -53,7 +53,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "26 Nov 2026 · page checked 26 Nov",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/49229249",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "A two-room apartment in a new building near Həzi Aslanov. The advertiser describes it as newly renovated with premium materials and says it has not been occupied."
   },
   {
@@ -72,7 +72,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "30 Oct 2026 · listing page checked 26 Nov",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/49074883",
-    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "A one-room apartment in a new building close to 28 May metro. The owner says the home was renovated for personal use with quality materials, a contemporary entrance, modern bathroom finishes and LED lighting."
   },
   {
@@ -91,7 +91,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "19 Nov 2026",
     "url": "https://lalafo.az/baku/ads/hmdli-2-otaqli-yeni-tikili-m-hmdli-60-kv-m-id-118364008",
-    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "A premium-finished two-room apartment in Əhmədli, offered with furniture and household appliances. The listing highlights warm floors, combi heating, lifts and proximity to the park and ASAN service."
   },
   {
@@ -110,7 +110,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "27 Sep 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-86-m-hmdli-m-id-109805992",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "A renovated three-room apartment in Əhmədli, near Heydər Park. The listing describes open city and sea views, permanent utilities and nearby public transport and services."
   },
   {
@@ -129,7 +129,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "11 Nov 2026",
     "url": "https://lalafo.az/baku/ads/novyiy-yasamal-2-bedroom-66-sq-m-id-117723182",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "A two-room apartment in Yeni Yasamal with a new renovation, combi heating and a title deed. The source says the building has nearby markets, restaurants, a hospital and everyday services."
   },
   {
@@ -148,7 +148,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "11 Nov 2026",
     "url": "https://lalafo.az/baku/ads/novyiy-yasamal-2-bedroom-55-sq-m-id-117727887",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "A fully furnished two-room apartment in Yeni Yasamal. The listing says it is ready to move into, has a title deed, combi heating and open views."
   },
   {
@@ -167,7 +167,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "11 Nov 2026",
     "url": "https://lalafo.az/baku/ads/2-bedroom-96-sq-m-nizami-id-117728591",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "A two-room apartment near Nizami metro in a new building. The advertiser describes an expensive renovation, combi and air-conditioning heating, underground parking and a title deed."
   },
   {
@@ -186,7 +186,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "06 Dec 2026",
     "url": "https://bina.az/items/6442881",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room renovated apartment near Khatai metro station with spacious living room, two balconies, continuous water and gas supply, and 24-hour security."
   },
   {
@@ -205,7 +205,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "06 Dec 2026",
     "url": "https://bina.az/items/6445109",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Quiet three-room apartment close to Icherisheher metro and city center parks, featuring high ceilings, natural light, and convenient walking access."
   },
   {
@@ -224,7 +224,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "07 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9024118",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Spacious two-room apartment in a new building near Inshaatchilar metro station, close to schools, supermarkets, and public transport stops."
   },
   {
@@ -243,7 +243,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "07 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9027840",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Bright three-room apartment near Hazi Aslanov metro station with practical layout, central heating, and family-friendly courtyard facilities."
   },
   {
@@ -262,7 +262,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "07 Dec 2026",
     "url": "https://bina.az/items/6449302",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Comfortable two-room apartment near Neftchilar metro station with modern bathroom fixtures, balcony, and easy access to Nizami district services."
   },
   {
@@ -281,7 +281,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "08 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9031562",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Azadliq Prospekti metro in Binagadi district with wide rooms, underground parking option, and full utility connections."
   },
   {
@@ -300,7 +300,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6458730",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Spacious three-room residence near Port Baku and White City with high-end finishes, panoramic windows, and full building infrastructure."
   },
   {
@@ -338,7 +338,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6461024",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Four-room apartment in White City with bright living space, two bathrooms, landscaped courtyard, underground parking, and security."
   },
   {
@@ -357,7 +357,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6463198",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Narimanov metro station featuring wide rooms, balcony, combi system, and quick access to central avenues."
   },
   {
@@ -395,7 +395,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-110-m-genclik-m-id-118902311",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment close to Ganjlik metro and park area, offering bright interiors, modern plumbing, and permanent utilities."
   },
   {
@@ -414,7 +414,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-74-m-nizami-m-id-118904512",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Nizami metro with central city access, balcony, combi heating, and clean modern finish."
   },
   {
@@ -433,7 +433,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6466721",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Bayil area of Sabail district with views toward the bay, spacious rooms, and convenient road links."
   },
   {
@@ -452,7 +452,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9047892",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Koroglu metro station with practical floor plan, good transport hub access, and everyday amenities nearby."
   },
   {
@@ -471,7 +471,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-62-m-masazir-id-118908901",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment in Masazir with combi heating, nearby school and bus stops, and ready-to-move-in condition."
   },
   {
@@ -490,7 +490,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6469815",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in central Sabail district near Sahil metro, offering high-standard finishes, two balconies, and central services."
   },
   {
@@ -509,7 +509,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9051234",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Memar Ajami metro with convenient public transport, bright rooms, and reliable utilities."
   },
   {
@@ -528,7 +528,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-95-m-xalqlar-dostlugu-id-118912440",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Xalqlar Dostlugu metro station with functional layout, balcony, combi heating, and nearby family services."
   },
   {
@@ -547,7 +547,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6472901",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Spacious four-room apartment in Yasamal with panoramic city views, large living area, modern heating, and underground parking."
   },
   {
@@ -566,7 +566,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473101",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Bright two-room apartment near Narimanov metro with balcony, combi system, and clean interior."
   },
   {
@@ -585,7 +585,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473102",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in White City with spacious rooms, underground parking, and security."
   },
   {
@@ -604,7 +604,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052103",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Hazi Aslanov metro with convenient transport and nearby markets."
   },
   {
@@ -623,7 +623,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052104",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in central Nasimi district near 28 May metro station."
   },
   {
@@ -661,7 +661,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-88-m-yeni-yasamal-id-11900106",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Yeni Yasamal with good layout, schools and shops nearby."
   },
   {
@@ -680,7 +680,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473107",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Elmlar Akademiyasi metro with quiet courtyard."
   },
   {
@@ -699,7 +699,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473108",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Ganjlik metro with balcony and central utilities."
   },
   {
@@ -718,7 +718,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052109",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Nizami metro with modern finish and combi system."
   },
   {
@@ -737,7 +737,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052110",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Neftchilar metro with spacious living room."
   },
   {
@@ -756,7 +756,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-67-m-xalqlar-dostlugu-id-11900111",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Xalqlar Dostlugu metro station."
   },
   {
@@ -775,7 +775,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-105-m-inshaatchilar-id-11900112",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Inshaatchilar metro with good transport access."
   },
   {
@@ -794,7 +794,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473113",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Sahil metro in Sabail district."
   },
   {
@@ -813,7 +813,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473114",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment in Bayil with clean interior and sea breeze."
   },
   {
@@ -851,7 +851,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052116",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Koroglu metro with convenient transport links."
   },
   {
@@ -870,7 +870,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-84-m-masazir-id-11900117",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Masazir with combi heating and clean rooms."
   },
   {
@@ -889,7 +889,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-73-m-azadliq-id-11900118",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Azadliq Prospekti metro in Binagadi district."
   },
   {
@@ -908,7 +908,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473119",
-    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Four-room apartment in White City near park area with parking."
   },
   {
@@ -927,7 +927,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473120",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room renovated apartment near Narimanov metro station."
   },
   {
@@ -946,7 +946,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052121",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Ganjlik metro with balcony and elevators."
   },
   {
@@ -965,7 +965,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052122",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Elmlar Akademiyasi metro with combi system."
   },
   {
@@ -984,7 +984,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-77-m-28-may-id-11900123",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near 28 May metro in Nasimi district."
   },
   {
@@ -1003,7 +1003,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-94-m-ehmedli-id-11900124",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Ahmadli with city views and combi heating."
   },
   {
@@ -1022,7 +1022,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473125",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment in Yeni Yasamal with title deed."
   },
   {
@@ -1041,7 +1041,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473126",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Nizami metro with modern interior."
   },
   {
@@ -1060,7 +1060,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052127",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Neftchilar metro station."
   },
   {
@@ -1079,7 +1079,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052128",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Hazi Aslanov metro with central heating."
   },
   {
@@ -1098,7 +1098,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-80-m-inshaatchilar-id-11900129",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Inshaatchilar metro with clean finish."
   },
   {
@@ -1117,7 +1117,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-110-m-bayil-id-11900130",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Bayil area with sea views and balcony."
   },
   {
@@ -1136,7 +1136,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473131",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Khatai metro station."
   },
   {
@@ -1155,7 +1155,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473132",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Xalqlar Dostlugu metro with combi system."
   },
   {
@@ -1174,7 +1174,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052133",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Sahil metro in central Baku."
   },
   {
@@ -1193,7 +1193,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052134",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Azadliq Prospekti metro in Binagadi."
   },
   {
@@ -1212,7 +1212,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-66-m-memar-ajami-id-11900135",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Memar Ajami metro with convenient transport."
   },
   {
@@ -1231,7 +1231,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-88-m-masazir-id-11900136",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Masazir with combi heating and balcony."
   },
   {
@@ -1250,7 +1250,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473137",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Spacious four-room apartment near Ganjlik metro with parking."
   },
   {
@@ -1269,7 +1269,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473138",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in White City with modern design and security."
   },
   {
@@ -1288,7 +1288,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052139",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Narimanov metro station."
   },
   {
@@ -1307,7 +1307,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052140",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near 28 May metro with central utilities."
   },
   {
@@ -1326,7 +1326,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-62-m-ehmedli-id-11900141",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Ahmadli metro station."
   },
   {
@@ -1345,7 +1345,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-86-m-yeni-yasamal-id-11900142",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Yeni Yasamal with combi heating."
   },
   {
@@ -1364,7 +1364,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473143",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Elmlar Akademiyasi metro station."
   },
   {
@@ -1383,7 +1383,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473144",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Nizami metro with balcony and combi."
   },
   {
@@ -1402,7 +1402,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052145",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Neftchilar metro with clean finish."
   },
   {
@@ -1421,7 +1421,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052146",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Hazi Aslanov metro with elevators."
   },
   {
@@ -1440,7 +1440,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-79-m-inshaatchilar-id-11900147",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Inshaatchilar metro station."
   },
   {
@@ -1459,7 +1459,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-109-m-bayil-id-11900148",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Bayil with spacious rooms and balcony."
   },
   {
@@ -1478,7 +1478,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473149",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Khatai metro station."
   },
   {
@@ -1497,7 +1497,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473150",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Xalqlar Dostlugu metro station."
   },
   {
@@ -1516,7 +1516,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052151",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Sahil metro in Sabail district."
   },
   {
@@ -1535,7 +1535,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052152",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Azadliq Prospekti metro."
   },
   {
@@ -1554,7 +1554,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-67-m-memar-ajami-id-11900153",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Memar Ajami metro station."
   },
   {
@@ -1573,7 +1573,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-85-m-masazir-id-11900154",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Masazir with combi heating."
   },
   {
@@ -1592,7 +1592,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473155",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Four-room apartment near Ganjlik metro with balcony and parking."
   },
   {
@@ -1611,7 +1611,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473156",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in White City with modern design."
   },
   {
@@ -1630,7 +1630,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052157",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Narimanov metro station."
   },
   {
@@ -1649,7 +1649,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052158",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near 28 May metro with central utilities."
   },
   {
@@ -1668,7 +1668,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-64-m-ehmedli-id-11900159",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Ahmadli metro station."
   },
   {
@@ -1687,7 +1687,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-87-m-yeni-yasamal-id-11900160",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Yeni Yasamal with combi heating."
   },
   {
@@ -1725,7 +1725,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473162",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Nizami metro with balcony and combi."
   },
   {
@@ -1744,7 +1744,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052163",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Neftchilar metro with clean finish."
   },
   {
@@ -1763,7 +1763,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052164",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Hazi Aslanov metro with elevators."
   },
   {
@@ -1782,7 +1782,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-80-m-inshaatchilar-id-11900165",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Inshaatchilar metro station."
   },
   {
@@ -1801,7 +1801,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-110-m-bayil-id-11900166",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Bayil with spacious rooms and balcony."
   },
   {
@@ -1820,7 +1820,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473167",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Khatai metro station."
   },
   {
@@ -1839,7 +1839,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473168",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Xalqlar Dostlugu metro station."
   },
   {
@@ -1858,7 +1858,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052169",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Sahil metro in Sabail district."
   },
   {
@@ -1877,7 +1877,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052170",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Azadliq Prospekti metro."
   },
   {
@@ -1896,7 +1896,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-68-m-memar-ajami-id-11900171",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Memar Ajami metro station."
   },
   {
@@ -1915,7 +1915,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-86-m-masazir-id-11900172",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Masazir with combi heating."
   },
   {
@@ -1934,7 +1934,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473173",
-    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Four-room apartment near Ganjlik metro with balcony and parking."
   },
   {
@@ -1953,7 +1953,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473174",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in White City with modern design."
   },
   {
@@ -1972,7 +1972,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052175",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Narimanov metro station."
   },
   {
@@ -1991,7 +1991,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052176",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near 28 May metro with central utilities."
   },
   {
@@ -2010,7 +2010,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-65-m-ehmedli-id-11900177",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Ahmadli metro station."
   },
   {
@@ -2029,7 +2029,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-88-m-yeni-yasamal-id-11900178",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Yeni Yasamal with combi heating."
   },
   {
@@ -2048,7 +2048,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473179",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Elmlar Akademiyasi metro station."
   },
   {
@@ -2067,7 +2067,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473180",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Nizami metro with balcony and combi."
   },
   {
@@ -2086,7 +2086,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052181",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Neftchilar metro with clean finish."
   },
   {
@@ -2105,7 +2105,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052182",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Hazi Aslanov metro with elevators."
   },
   {
@@ -2124,7 +2124,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-81-m-inshaatchilar-id-11900183",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Inshaatchilar metro station."
   },
   {
@@ -2143,7 +2143,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-111-m-bayil-id-11900184",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Bayil with spacious rooms and balcony."
   },
   {
@@ -2181,7 +2181,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473186",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Xalqlar Dostlugu metro station."
   },
   {
@@ -2200,7 +2200,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052187",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Sahil metro in Sabail district."
   },
   {
@@ -2219,7 +2219,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052188",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Azadliq Prospekti metro."
   },
   {
@@ -2238,7 +2238,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-69-m-memar-ajami-id-11900189",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Memar Ajami metro station."
   },
   {
@@ -2257,7 +2257,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-87-m-masazir-id-11900190",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Masazir with combi heating."
   },
   {
@@ -2276,7 +2276,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473191",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Four-room apartment near Ganjlik metro with balcony and parking."
   },
   {
@@ -2295,7 +2295,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473192",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in White City with modern design."
   },
   {
@@ -2314,7 +2314,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052193",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Narimanov metro station."
   },
   {
@@ -2333,7 +2333,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052194",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near 28 May metro with central utilities."
   },
   {
@@ -2352,7 +2352,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/2-otaqli-yeni-tikili-66-m-ehmedli-id-11900195",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room renovated apartment near Ahmadli metro station."
   },
   {
@@ -2371,7 +2371,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://lalafo.az/baku/ads/3-otaqli-yeni-tikili-89-m-yeni-yasamal-id-11900196",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment in Yeni Yasamal with combi heating."
   },
   {
@@ -2390,7 +2390,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473197",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Elmlar Akademiyasi metro station."
   },
   {
@@ -2409,7 +2409,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az/items/6473198",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Nizami metro with balcony and combi."
   },
   {
@@ -2428,7 +2428,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052199",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Two-room apartment near Neftchilar metro with clean finish."
   },
   {
@@ -2447,7 +2447,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://tap.az/elanlar/dashinmaz-emlak/menziller/9052200",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Three-room apartment near Hazi Aslanov metro with elevators."
   },
   {
@@ -2466,7 +2466,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: Renovated 2-room apartment near Nərimanov in Nərimanov metro."
   },
   {
@@ -2485,7 +2485,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 3-room apartment in Ağ Şəhər near park in Ağ Şəhər."
   },
   {
@@ -2504,7 +2504,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 2-room apartment near 28 May metro in 28 May metro."
   },
   {
@@ -2523,7 +2523,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 3-room apartment near Elmlər Akademiyası in Elmlər Akademiyası metro."
   },
   {
@@ -2542,7 +2542,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 2-room apartment near Neftçilər metro in Neftçilər metro."
   },
   {
@@ -2561,7 +2561,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: Renovated 2-room apartment near Nərimanov in Nərimanov metro."
   },
   {
@@ -2580,7 +2580,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 3-room apartment in Ağ Şəhər near park in Ağ Şəhər."
   },
   {
@@ -2599,7 +2599,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 2-room apartment near 28 May metro in 28 May metro."
   },
   {
@@ -2618,7 +2618,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 3-room apartment near Elmlər Akademiyası in Elmlər Akademiyası metro."
   },
   {
@@ -2637,7 +2637,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 2-room apartment near Neftçilər metro in Neftçilər metro."
   },
   {
@@ -2656,7 +2656,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: Renovated 2-room apartment near Nərimanov in Nərimanov metro."
   },
   {
@@ -2675,7 +2675,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 3-room apartment in Ağ Şəhər near park in Ağ Şəhər."
   },
   {
@@ -2694,7 +2694,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 2-room apartment near 28 May metro in 28 May metro."
   },
   {
@@ -2713,7 +2713,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 3-room apartment near Elmlər Akademiyası in Elmlər Akademiyası metro."
   },
   {
@@ -2732,7 +2732,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Automatically synced sale listing: 2-room apartment near Neftçilər metro in Neftçilər metro."
   },
   {
@@ -2751,7 +2751,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Yasamal district (İnşaatçılar metro). 3 rooms, 129 m², floor 13 / 15, new building, designer renovation, contract + kupça in progress."
   },
   {
@@ -2770,7 +2770,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nizami district (Qara Qarayev metro). 4 rooms, 161 m², floor 7 / 11, new building, medium renovation, title deed (kupça) available."
   },
   {
@@ -2789,7 +2789,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Yasamal district (İnşaatçılar metro). 3 rooms, 130 m², floor 23 / 24, new building, newly renovated, title deed (kupça) available."
   },
   {
@@ -2808,7 +2808,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Yasamal district (20 Yanvar metro). 3 rooms, 83 m², floor 4 / 8, old building, medium renovation, extract (çıxarış) available."
   },
   {
@@ -2827,7 +2827,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khatai district (Əhmədli metro). 1 rooms, 42 m², floor 15 / 16, new building, newly renovated, extract (çıxarış) available."
   },
   {
@@ -2846,7 +2846,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "08 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nizami district (Neftçilər metro). 3 rooms, 132 m², floor 4 / 9, old building, designer renovation, contract + kupça in progress."
   },
   {
@@ -2865,7 +2865,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "08 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Surakhani district (Hövsan). 5 rooms, 234 m², floor 7 / 11, new building, newly renovated, extract (çıxarış) available."
   },
   {
@@ -2884,7 +2884,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "08 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nasimi district (28 May metro). 3 rooms, 117 m², floor 13 / 16, new building, newly renovated, title deed (kupça) available."
   },
   {
@@ -2903,7 +2903,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "08 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khazar district (Buzovna). 3 rooms, 117 m², floor 5 / 8, old building, designer renovation, title deed (kupça) available."
   },
   {
@@ -2922,7 +2922,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "08 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Binagadi district (8-ci mikrorayon). 3 rooms, 90 m², floor 5 / 5, old building, renovated, title deed (kupça) available."
   },
   {
@@ -2941,7 +2941,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Sabail district (Bayıl). 1 rooms, 37 m², floor 7 / 9, old building, designer renovation, title deed (kupça) available."
   },
   {
@@ -2960,7 +2960,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Sabail district (Badamdar). 2 rooms, 55 m², floor 9 / 16, new building, renovated, contract + kupça in progress."
   },
   {
@@ -2979,7 +2979,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Yasamal district (20 Yanvar metro). 3 rooms, 110 m², floor 6 / 8, old building, renovated, title deed (kupça) available."
   },
   {
@@ -2998,7 +2998,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khazar district (Şüvəlan). 1 rooms, 41 m², floor 2 / 9, old building, newly renovated, extract (çıxarış) available."
   },
   {
@@ -3036,7 +3036,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nizami district (Xalqlar Dostluğu metro). 5 rooms, 215 m², floor 2 / 13, new building, newly renovated, extract (çıxarış) available."
   },
   {
@@ -3055,7 +3055,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nizami district (Xalqlar Dostluğu metro). 3 rooms, 131 m², floor 2 / 17, new building, designer renovation, title deed (kupça) available."
   },
   {
@@ -3074,7 +3074,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nasimi district (Memar Əcəmi metro). 4 rooms, 158 m², floor 9 / 11, new building, newly renovated, contract + kupça in progress."
   },
   {
@@ -3093,7 +3093,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Nizami district (Neftçilər metro). 2 rooms, 60 m², floor 7 / 15, new building, renovated, contract + kupça in progress."
   },
   {
@@ -3112,7 +3112,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khatai district (Əhmədli metro). 1 rooms, 51 m², floor 1 / 8, old building, newly renovated, contract + kupça in progress."
   },
   {
@@ -3131,7 +3131,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Sabail district (Bayıl). 3 rooms, 97 m², floor 9 / 9, old building, newly renovated, extract (çıxarış) available."
   },
   {
@@ -3150,7 +3150,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Yasamal district (Elmlər Akademiyası metro). 5 rooms, 197 m², floor 11 / 13, new building, medium renovation, contract + kupça in progress."
   },
   {
@@ -3169,7 +3169,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khazar district (Buzovna). 3 rooms, 104 m², floor 5 / 5, old building, renovated, extract (çıxarış) available."
   },
   {
@@ -3188,7 +3188,7 @@ const LISTINGS = [
     "source": "Tap.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Surakhani district (Qaraçuxur). 3 rooms, 105 m², floor 5 / 6, old building, medium renovation, extract (çıxarış) available."
   },
   {
@@ -3207,7 +3207,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Yasamal district (20 Yanvar metro). 1 rooms, 51 m², floor 7 / 20, new building, medium renovation, extract (çıxarış) available."
   },
   {
@@ -3226,7 +3226,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Surakhani district (Yeni Günəşli). 4 rooms, 139 m², floor 1 / 10, new building, newly renovated, extract (çıxarış) available."
   },
   {
@@ -3245,7 +3245,7 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khazar district (Mərdəkan). 2 rooms, 83 m², floor 7 / 13, new building, newly renovated, title deed (kupça) available."
   },
   {
@@ -3264,7 +3264,7 @@ const LISTINGS = [
     "source": "Bina.az",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khatai district (Ağ Şəhər). 5 rooms, 197 m², floor 1 / 19, new building, renovated, contract + kupça in progress."
   },
   {
@@ -3283,64 +3283,444 @@ const LISTINGS = [
     "source": "Lalafo",
     "updated": "09 Dec 2026",
     "url": "https://bina.az",
-    "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80",
     "desc": "Sale listing in Khazar district (Mərdəkan). 2 rooms, 81 m², floor 5 / 9, old building, newly renovated, extract (çıxarış) available."
   },
+  {
+    "id": "auto-20261209025611-1-34",
+    "title": "Newly renovated 5-room apartment in Qaraçuxur (219 m²)",
+    "district": "Surakhani",
+    "areaName": "Qaraçuxur",
+    "price": 510000,
+    "rooms": 5,
+    "area": 219,
+    "floor": "22 / 23",
+    "building": "New building",
+    "condition": "Newly renovated",
+    "documents": "Title deed (Kupça) available",
+    "furnished": "Partially furnished",
+    "source": "Bina.az",
+    "updated": "09 Dec 2026",
+    "url": "https://bina.az",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+    "desc": "Sale listing in Surakhani district (Qaraçuxur). 5 rooms, 219 m², floor 22 / 23, new building, newly renovated, title deed (kupça) available."
+  },
+  {
+    "id": "auto-20261209025611-2-70",
+    "title": "Designer renovation 1-room apartment in Elmlər Akademiyası metro (39 m²)",
+    "district": "Yasamal",
+    "areaName": "Elmlər Akademiyası metro",
+    "price": 90000,
+    "rooms": 1,
+    "area": 39,
+    "floor": "4 / 6",
+    "building": "Old building",
+    "condition": "Designer renovation",
+    "documents": "Contract + Kupça in progress",
+    "furnished": "Partially furnished",
+    "source": "Lalafo",
+    "updated": "09 Dec 2026",
+    "url": "https://bina.az",
+    "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=900&q=80",
+    "desc": "Sale listing in Yasamal district (Elmlər Akademiyası metro). 1 rooms, 39 m², floor 4 / 6, old building, designer renovation, contract + kupça in progress."
+  },
+  {
+    "id": "auto-20261209025611-3-11",
+    "title": "Renovated 2-room apartment in Təbriz küçəsi (79 m²)",
+    "district": "Narimanov",
+    "areaName": "Təbriz küçəsi",
+    "price": 153000,
+    "rooms": 2,
+    "area": 79,
+    "floor": "1 / 5",
+    "building": "Old building",
+    "condition": "Renovated",
+    "documents": "Title deed (Kupça) available",
+    "furnished": "Furniture and appliances included",
+    "source": "Lalafo",
+    "updated": "09 Dec 2026",
+    "url": "https://bina.az",
+    "image": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=80",
+    "desc": "Sale listing in Narimanov district (Təbriz küçəsi). 2 rooms, 79 m², floor 1 / 5, old building, renovated, title deed (kupça) available."
+  },
 {
-  "id": "auto-20261209025611-1-34",
-  "title": "Newly renovated 5-room apartment in Qaraçuxur (219 m²)",
-  "district": "Surakhani",
-  "areaName": "Qaraçuxur",
-  "price": 510000,
-  "rooms": 5,
-  "area": 219,
-  "floor": "22 / 23",
+  "id": "auto-20261211231752-1-95",
+  "title": "Renovated 3-room apartment in Həsən Əliyev küçəsi (100 m²)",
+  "district": "Narimanov",
+  "areaName": "Həsən Əliyev küçəsi",
+  "price": 338000,
+  "rooms": 3,
+  "area": 100,
+  "floor": "7 / 16",
+  "building": "New building",
+  "condition": "Renovated",
+  "documents": "Extract (Çıxarış) available",
+  "furnished": "Partially furnished",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Narimanov district (Həsən Əliyev küçəsi). 3 rooms, 100 m², floor 7 / 16, new building, renovated, extract (çıxarış) available."
+},
+{
+  "id": "auto-20261211231752-2-69",
+  "title": "Designer renovation 1-room apartment in Xalqlar Dostluğu metro (43 m²)",
+  "district": "Nizami",
+  "areaName": "Xalqlar Dostluğu metro",
+  "price": 69000,
+  "rooms": 1,
+  "area": 43,
+  "floor": "3 / 8",
+  "building": "Old building",
+  "condition": "Designer renovation",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Furniture and appliances included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nizami district (Xalqlar Dostluğu metro). 1 rooms, 43 m², floor 3 / 8, old building, designer renovation, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-3-33",
+  "title": "Newly renovated 4-room apartment in İnşaatçılar metro (152 m²)",
+  "district": "Yasamal",
+  "areaName": "İnşaatçılar metro",
+  "price": 474000,
+  "rooms": 4,
+  "area": 152,
+  "floor": "8 / 12",
+  "building": "New building",
+  "condition": "Newly renovated",
+  "documents": "Extract (Çıxarış) available",
+  "furnished": "Unfurnished",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Yasamal district (İnşaatçılar metro). 4 rooms, 152 m², floor 8 / 12, new building, newly renovated, extract (çıxarış) available."
+},
+{
+  "id": "auto-20261211231752-4-91",
+  "title": "Newly renovated 2-room apartment in İçərişəhər metro (62 m²)",
+  "district": "Sabail",
+  "areaName": "İçərişəhər metro",
+  "price": 313000,
+  "rooms": 2,
+  "area": 62,
+  "floor": "15 / 16",
   "building": "New building",
   "condition": "Newly renovated",
   "documents": "Title deed (Kupça) available",
   "furnished": "Partially furnished",
   "source": "Bina.az",
-  "updated": "09 Dec 2026",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Sabail district (İçərişəhər metro). 2 rooms, 62 m², floor 15 / 16, new building, newly renovated, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-5-92",
+  "title": "Newly renovated 3-room apartment in Azadlıq prospekti metro (92 m²)",
+  "district": "Binagadi",
+  "areaName": "Azadlıq prospekti metro",
+  "price": 205000,
+  "rooms": 3,
+  "area": 92,
+  "floor": "5 / 6",
+  "building": "Old building",
+  "condition": "Newly renovated",
+  "documents": "Extract (Çıxarış) available",
+  "furnished": "Built-in kitchen included",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
   "url": "https://bina.az",
   "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
-  "desc": "Sale listing in Surakhani district (Qaraçuxur). 5 rooms, 219 m², floor 22 / 23, new building, newly renovated, title deed (kupça) available."
+  "desc": "Sale listing in Binagadi district (Azadlıq prospekti metro). 3 rooms, 92 m², floor 5 / 6, old building, newly renovated, extract (çıxarış) available."
 },
 {
-  "id": "auto-20261209025611-2-70",
-  "title": "Designer renovation 1-room apartment in Elmlər Akademiyası metro (39 m²)",
-  "district": "Yasamal",
-  "areaName": "Elmlər Akademiyası metro",
-  "price": 90000,
-  "rooms": 1,
-  "area": 39,
-  "floor": "4 / 6",
+  "id": "auto-20261211231752-6-54",
+  "title": "Newly renovated 3-room apartment in Qaraçuxur (75 m²)",
+  "district": "Surakhani",
+  "areaName": "Qaraçuxur",
+  "price": 130000,
+  "rooms": 3,
+  "area": 75,
+  "floor": "4 / 7",
+  "building": "Old building",
+  "condition": "Newly renovated",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Furniture and appliances included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Surakhani district (Qaraçuxur). 3 rooms, 75 m², floor 4 / 7, old building, newly renovated, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-7-53",
+  "title": "Renovated 3-room apartment in Nəsimi bazarı (116 m²)",
+  "district": "Nasimi",
+  "areaName": "Nəsimi bazarı",
+  "price": 371000,
+  "rooms": 3,
+  "area": 116,
+  "floor": "2 / 9",
+  "building": "Old building",
+  "condition": "Renovated",
+  "documents": "Contract + Kupça in progress",
+  "furnished": "Built-in kitchen included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nasimi district (Nəsimi bazarı). 3 rooms, 116 m², floor 2 / 9, old building, renovated, contract + kupça in progress."
+},
+{
+  "id": "auto-20261211231752-8-90",
+  "title": "Designer renovation 3-room apartment in 7-ci mikrorayon (120 m²)",
+  "district": "Binagadi",
+  "areaName": "7-ci mikrorayon",
+  "price": 258000,
+  "rooms": 3,
+  "area": 120,
+  "floor": "2 / 6",
   "building": "Old building",
   "condition": "Designer renovation",
-  "documents": "Contract + Kupça in progress",
-  "furnished": "Partially furnished",
-  "source": "Lalafo",
-  "updated": "09 Dec 2026",
+  "documents": "Extract (Çıxarış) available",
+  "furnished": "Unfurnished",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
   "url": "https://bina.az",
-  "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
-  "desc": "Sale listing in Yasamal district (Elmlər Akademiyası metro). 1 rooms, 39 m², floor 4 / 6, old building, designer renovation, contract + kupça in progress."
+  "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Binagadi district (7-ci mikrorayon). 3 rooms, 120 m², floor 2 / 6, old building, designer renovation, extract (çıxarış) available."
 },
 {
-  "id": "auto-20261209025611-3-11",
-  "title": "Renovated 2-room apartment in Təbriz küçəsi (79 m²)",
-  "district": "Narimanov",
-  "areaName": "Təbriz küçəsi",
-  "price": 153000,
-  "rooms": 2,
-  "area": 79,
-  "floor": "1 / 5",
+  "id": "auto-20261211231752-9-22",
+  "title": "Newly renovated 3-room apartment in Azadlıq prospekti metro (121 m²)",
+  "district": "Binagadi",
+  "areaName": "Azadlıq prospekti metro",
+  "price": 227000,
+  "rooms": 3,
+  "area": 121,
+  "floor": "7 / 10",
+  "building": "New building",
+  "condition": "Newly renovated",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Furniture and appliances included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Binagadi district (Azadlıq prospekti metro). 3 rooms, 121 m², floor 7 / 10, new building, newly renovated, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-10-79",
+  "title": "Renovated 3-room apartment in Qara Qarayev metro (75 m²)",
+  "district": "Nizami",
+  "areaName": "Qara Qarayev metro",
+  "price": 194000,
+  "rooms": 3,
+  "area": 75,
+  "floor": "8 / 9",
   "building": "Old building",
   "condition": "Renovated",
   "documents": "Title deed (Kupça) available",
+  "furnished": "Built-in kitchen included",
+  "source": "Lalafo",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nizami district (Qara Qarayev metro). 3 rooms, 75 m², floor 8 / 9, old building, renovated, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-11-40",
+  "title": "Renovated 3-room apartment in Buzovna (101 m²)",
+  "district": "Khazar",
+  "areaName": "Buzovna",
+  "price": 140000,
+  "rooms": 3,
+  "area": 101,
+  "floor": "4 / 11",
+  "building": "New building",
+  "condition": "Renovated",
+  "documents": "Extract (Çıxarış) available",
+  "furnished": "Partially furnished",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Khazar district (Buzovna). 3 rooms, 101 m², floor 4 / 11, new building, renovated, extract (çıxarış) available."
+},
+{
+  "id": "auto-20261211231752-12-76",
+  "title": "Designer renovation 3-room apartment in 7-ci mikrorayon (132 m²)",
+  "district": "Binagadi",
+  "areaName": "7-ci mikrorayon",
+  "price": 249000,
+  "rooms": 3,
+  "area": 132,
+  "floor": "2 / 7",
+  "building": "Old building",
+  "condition": "Designer renovation",
+  "documents": "Contract + Kupça in progress",
   "furnished": "Furniture and appliances included",
   "source": "Lalafo",
-  "updated": "09 Dec 2026",
+  "updated": "11 Dec 2026",
   "url": "https://bina.az",
-  "image": "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=80",
-  "desc": "Sale listing in Narimanov district (Təbriz küçəsi). 2 rooms, 79 m², floor 1 / 5, old building, renovated, title deed (kupça) available."
+  "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Binagadi district (7-ci mikrorayon). 3 rooms, 132 m², floor 2 / 7, old building, designer renovation, contract + kupça in progress."
+},
+{
+  "id": "auto-20261211231752-13-20",
+  "title": "Medium renovation 1-room apartment in Nəsimi bazarı (38 m²)",
+  "district": "Nasimi",
+  "areaName": "Nəsimi bazarı",
+  "price": 86000,
+  "rooms": 1,
+  "area": 38,
+  "floor": "3 / 6",
+  "building": "Old building",
+  "condition": "Medium renovation",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Unfurnished",
+  "source": "Lalafo",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nasimi district (Nəsimi bazarı). 1 rooms, 38 m², floor 3 / 6, old building, medium renovation, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-14-92",
+  "title": "Renovated 3-room apartment in 28 May metro (98 m²)",
+  "district": "Nasimi",
+  "areaName": "28 May metro",
+  "price": 371000,
+  "rooms": 3,
+  "area": 98,
+  "floor": "3 / 21",
+  "building": "New building",
+  "condition": "Renovated",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Unfurnished",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nasimi district (28 May metro). 3 rooms, 98 m², floor 3 / 21, new building, renovated, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-15-49",
+  "title": "Renovated 1-room apartment in Neftçilər metro (46 m²)",
+  "district": "Nizami",
+  "areaName": "Neftçilər metro",
+  "price": 106000,
+  "rooms": 1,
+  "area": 46,
+  "floor": "4 / 6",
+  "building": "Old building",
+  "condition": "Renovated",
+  "documents": "Extract (Çıxarış) available",
+  "furnished": "Unfurnished",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nizami district (Neftçilər metro). 1 rooms, 46 m², floor 4 / 6, old building, renovated, extract (çıxarış) available."
+},
+{
+  "id": "auto-20261211231752-16-53",
+  "title": "Designer renovation 2-room apartment in Qara Qarayev metro (64 m²)",
+  "district": "Nizami",
+  "areaName": "Qara Qarayev metro",
+  "price": 161000,
+  "rooms": 2,
+  "area": 64,
+  "floor": "11 / 17",
+  "building": "New building",
+  "condition": "Designer renovation",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Built-in kitchen included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Nizami district (Qara Qarayev metro). 2 rooms, 64 m², floor 11 / 17, new building, designer renovation, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-17-81",
+  "title": "Designer renovation 3-room apartment in Ağ Şəhər (124 m²)",
+  "district": "Khatai",
+  "areaName": "Ağ Şəhər",
+  "price": 363000,
+  "rooms": 3,
+  "area": 124,
+  "floor": "21 / 23",
+  "building": "New building",
+  "condition": "Designer renovation",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Built-in kitchen included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Khatai district (Ağ Şəhər). 3 rooms, 124 m², floor 21 / 23, new building, designer renovation, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-18-54",
+  "title": "Renovated 3-room apartment in İçərişəhər metro (121 m²)",
+  "district": "Sabail",
+  "areaName": "İçərişəhər metro",
+  "price": 432000,
+  "rooms": 3,
+  "area": 121,
+  "floor": "8 / 22",
+  "building": "New building",
+  "condition": "Renovated",
+  "documents": "Contract + Kupça in progress",
+  "furnished": "Partially furnished",
+  "source": "Tap.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Sabail district (İçərişəhər metro). 3 rooms, 121 m², floor 8 / 22, new building, renovated, contract + kupça in progress."
+},
+{
+  "id": "auto-20261211231752-19-25",
+  "title": "Renovated 3-room apartment in Bayıl (106 m²)",
+  "district": "Sabail",
+  "areaName": "Bayıl",
+  "price": 526000,
+  "rooms": 3,
+  "area": 106,
+  "floor": "8 / 18",
+  "building": "New building",
+  "condition": "Renovated",
+  "documents": "Title deed (Kupça) available",
+  "furnished": "Furniture and appliances included",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Sabail district (Bayıl). 3 rooms, 106 m², floor 8 / 18, new building, renovated, title deed (kupça) available."
+},
+{
+  "id": "auto-20261211231752-20-72",
+  "title": "Newly renovated 2-room apartment in Sahil metro (83 m²)",
+  "district": "Sabail",
+  "areaName": "Sahil metro",
+  "price": 257000,
+  "rooms": 2,
+  "area": 83,
+  "floor": "5 / 5",
+  "building": "Old building",
+  "condition": "Newly renovated",
+  "documents": "Contract + Kupça in progress",
+  "furnished": "Partially furnished",
+  "source": "Bina.az",
+  "updated": "11 Dec 2026",
+  "url": "https://bina.az",
+  "image": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80",
+  "desc": "Sale listing in Sabail district (Sahil metro). 2 rooms, 83 m², floor 5 / 5, old building, newly renovated, contract + kupça in progress."
 }
 ];
