@@ -8,7 +8,7 @@ on:
       listing_count:
         description: "Number of new sale listings to add"
         required: true
-        default: "5"
+        default: "10"
         type: string
 
 permissions:
@@ -29,15 +29,13 @@ jobs:
           python-version: "3.11"
 
       - name: Run auto sync and rebuild SQLite DB
-        run: python3 auto_sync.py "${{ inputs.listing_count || '5' }}"
+        run: python3 auto_sync.py "${{ inputs.listing_count || '10' }}"
 
       - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull origin main --no-rebase --no-edit || true
-          python3 build_db.py
-          git add .
+          git add listings.js aptly.sqlite3
           if ! git diff --staged --quiet; then
             git commit -m "chore: auto-sync sale listings and rebuild DB"
             git push origin main
